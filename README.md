@@ -59,9 +59,9 @@ No build step is needed. An internet connection is required for jQuery and Googl
 https://github.com/Moonw2323/bean-journey
 
 ## Team members 
--Chelirem Mounib
--Karuna Rayamajhi
--Saurab Pradhan
+-Chelirem Mounib. 
+-Karuna Rayamajhi. 
+-Saurab Pradhan. 
 
 ## References
 
