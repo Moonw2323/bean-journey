@@ -59,13 +59,13 @@ No build step is needed. An internet connection is required for jQuery and Googl
 https://github.com/Moonw2323/bean-journey
 
 ## Team members 
-Chelirem mounib
-Karuna Rayamajhi
-Saurab Pradhan
+-Chelirem Mounib
+-Karuna Rayamajhi
+-Saurab Pradhan
 
 ## References
 
 - jQuery 3.7.1, https://jquery.com (loaded from cdnjs)
 - Google Fonts: Fraunces and Karla, https://fonts.google.com
-- "Bros code" from Youtube
+- "Bros code" from Youtube https://www.youtube.com/@BroCodez
 
